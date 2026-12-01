@@ -1,0 +1,17 @@
+<section id="compare">
+<div class="head">
+<p class="eyebrow">Where it fits</p>
+<h2>Compared with the usual options</h2>
+</div>
+<table class="table">
+<tr><th style="width:34%;"></th><th style="width:22%;">LLM-only rewrite</th><th style="width:22%;">Hand-written rules</th><th style="width:22%;">This agent</th></tr>
+<tr><td>How breakage is found</td><td>Model guesses</td><td>Rules per library</td><td>Warnings, changelog, tests</td></tr>
+<tr><td>Works for a new library</td><td>Yes</td><td>Only once rules are written</td><td>Yes, from its changelog</td></tr>
+<tr><td>Changes beyond renames</td><td>Yes</td><td>Rarely</td><td>Yes, via the LLM step</td></tr>
+<tr><td>Proves each fix with tests</td><td>No</td><td>No</td><td>Yes, full suite</td></tr>
+<tr><td>Can edit your tests</td><td>Often</td><td>No</td><td>Never, locked</td></tr>
+<tr><td>Undo if it fails</td><td>Manual</td><td>Manual</td><td>Automatic rollback</td></tr>
+</table>
+<p class="note">Hand-written rules include linters with upgrade fixes, such as Ruff’s NumPy 2.0 rule. They are exact but cover one library each.</p>
+<aside>Be fair to the alternatives. Linter rules are precise but someone has to write them per library. Pure LLM tools are flexible but unverified. We combine the two and put the test suite in charge.</aside>
+</section>

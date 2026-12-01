@@ -1,0 +1,26 @@
+<section id="scale" class="dark">
+<div class="head">
+<p class="eyebrow">Result 3 · Cost and scale</p>
+<h2>Cost grows with the change, not the codebase</h2>
+</div>
+<div class="row grow" style="align-items:flex-start;">
+<div class="stat rise" style="--i:0;">
+<p class="num" style="font-size:104px;">1,151</p>
+<p class="label">LLM tokens for the whole migration. The model sees one broken function, never the codebase.</p>
+</div>
+<div class="stat rise" style="--i:1;">
+<p class="num" style="font-size:104px;">2 of 8</p>
+<p class="label">test files rerun after a fix, at most. Picked from the import graph. The final check runs all 8.</p>
+</div>
+<div class="stat rise" style="--i:2;">
+<p class="num" style="font-size:104px;">−45%</p>
+<p class="label">test time while fixing: 4.5 s instead of about 8.1 s for full reruns.</p>
+</div>
+<div class="stat rise" style="--i:3;">
+<p class="num" style="font-size:104px;">13/13</p>
+<p class="label">tests green. 0 test files edited. Flaky check: same results on two runs.</p>
+</div>
+</div>
+<p class="note">Run 20261201-105527 · shop demo: 8 modules, 6 using removed NumPy APIs · 5 fixes by rule, 1 by Groq gpt-oss-120b · NumPy demo, run 20261201-101946: 1,144 tokens</p>
+<aside>This answers the token question. Detection is plain code, so the model only gets a capped prompt: one file's flagged lines, the matching changelog entry and the failing test output. Each provider has its own prompt budget, and if the fallback switches from Groq to a small local model, the prompt is rebuilt to fit. Nothing is lost on a switch, because the run's state lives on disk, not in a chat history. On testing: after each fix we rerun only the test files that import the changed file, then the full suite once at the end. If asked about LangGraph: our pipeline already is that graph, with nodes, conditional edges, saved state and a call log, written in plain Python so every step is auditable.</aside>
+</section>

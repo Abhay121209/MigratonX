@@ -1,0 +1,16 @@
+<section id="robust">
+<div class="head">
+<p class="eyebrow">Built from real failures</p>
+<h2>What today’s runs forced us to handle</h2>
+</div>
+<table class="table">
+<tr><th style="width:46%;">What broke during real runs</th><th style="width:54%;">What the agent does now</th></tr>
+<tr><td>Gemini 2.5 Flash retired (HTTP 404)</td><td>Lists the key’s models, switches to the newest Flash</td></tr>
+<tr><td>Groq’s Llama 3.3 retired (HTTP 404)</td><td>Picks the best chat model from the provider’s own list</td></tr>
+<tr><td>Servers overloaded or rate limited (503, 429)</td><td>Retries with growing waits, then the next provider</td></tr>
+<tr><td>Campus network intercepting HTTPS</td><td>Can use the OS certificate store; never disables checks</td></tr>
+<tr><td>Removed import stopped every test loading</td><td>Counts “tests now load” as progress, not a regression</td></tr>
+<tr><td>LLM edit with broken indentation</td><td>Tries both indentation readings before rejecting</td></tr>
+</table>
+<aside>Nothing here was planned up front. Each row is a failure we hit in a real run today, and in every case the safety net held: the run rolled back cleanly. Then we made the agent handle it.</aside>
+</section>

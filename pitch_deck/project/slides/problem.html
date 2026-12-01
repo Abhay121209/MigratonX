@@ -1,0 +1,21 @@
+<section id="problem">
+<div class="head">
+<p class="eyebrow">The problem</p>
+<h2>Library upgrades break working code</h2>
+</div>
+<div class="row grow">
+<div class="card rise" style="--i:0;">
+<p class="tag">Breakage is scattered</p>
+<p class="body">Removed functions, renamed arguments, new units, sync code that must become async. One upgrade touches files nobody has opened in a year.</p>
+</div>
+<div class="card rise" style="--i:1;">
+<p class="tag-warn">LLM-only tools guess</p>
+<p class="body">Ask an AI “what changed?” and it can miss real breakage, invent problems that don’t exist, or quietly edit the tests until they pass.</p>
+</div>
+<div class="card rise" style="--i:2;">
+<p class="tag">Teams need proof</p>
+<p class="body">A reviewer has to trust the diff. That means knowing why each line changed, what checked it, and how to undo it.</p>
+</div>
+</div>
+<aside>Frame the pain: upgrades are tedious and risky. AI helps, but on its own it guesses, and it can “fix” tests instead of code. What a team actually needs is evidence for every change and a guaranteed way back.</aside>
+</section>

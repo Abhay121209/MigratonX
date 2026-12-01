@@ -1,0 +1,17 @@
+<section id="diff">
+<div class="head">
+<p class="eyebrow">The diff a reviewer sees</p>
+<h2>Every line says how it was fixed</h2>
+</div>
+<table class="table-mono">
+<tr><th style="width:36%;">Before</th><th style="width:44%;">After</th><th style="width:20%;">Fixed by</th></tr>
+<tr><td>np.product(values)</td><td>np.prod(values)</td><td>Changelog rule</td></tr>
+<tr><td>np.NaN</td><td>np.nan</td><td>Changelog rule</td></tr>
+<tr><td>dtype=np.float_</td><td>dtype=np.float64</td><td>Changelog rule</td></tr>
+<tr><td>from numpy import row_stack</td><td>from numpy import vstack as row_stack</td><td>Changelog rule</td></tr>
+<tr><td>np.trapz(y, x=x)</td><td>np.trapezoid(y, x=x)</td><td>Changelog rule</td></tr>
+<tr><td>np.msort(a)</td><td>np.sort(a, axis=0)</td><td>LLM · tests 10 → 11</td></tr>
+</table>
+<p class="note">Each row in the report also cites its evidence (changelog line, warning or failing test) and which tests cover it.</p>
+<aside>Six of the eleven changes. Note the import rewrite: we keep the old local name so no other line has to change. The one LLM fix lists the measurable reason it was kept: passing tests went from 10 to 11.</aside>
+</section>

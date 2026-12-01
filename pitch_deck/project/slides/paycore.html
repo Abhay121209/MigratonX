@@ -1,0 +1,21 @@
+<section id="paycore" class="alt">
+<div class="head">
+<p class="eyebrow">Result 2 · PayCore SDK v2 (in progress)</p>
+<h2>A harder case: sync to async</h2>
+</div>
+<div class="row grow">
+<div class="card rise" style="--i:0; flex:1.4;">
+<p class="tag">What the LLM changed on attempt 1</p>
+<p class="body">Client config dict, with seconds converted to milliseconds</p>
+<p class="body">Both functions converted to <span class="mono">async def</span> with <span class="mono">await</span></p>
+<p class="body">Dollars to cents with <span class="mono">round()</span>, not <span class="mono">int()</span></p>
+<p class="body">Two removed exceptions merged into one, checked by <span class="mono">.code</span></p>
+</div>
+<div class="card rise" style="--i:1;">
+<p class="tag-warn">Not green yet</p>
+<h3>3 of 4 tests passing</h3>
+<p class="body">The model misread the refund’s return type. The suite caught it, and the whole run rolled back as designed. We fixed the retry gaps this exposed; the re-run is pending.</p>
+</div>
+</div>
+<aside>Here no changelog rule applies: every change is structural. The LLM did most of it in one go. It got one return type wrong, the tests caught it, and nothing half-migrated was left behind. Be upfront that this one isn’t green yet.</aside>
+</section>

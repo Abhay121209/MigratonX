@@ -1,0 +1,16 @@
+[project]
+name = "api-migration-agent"
+version = "0.1.0"
+description = "Upgrade a Python project to a newer library version using deprecation signals, changelog rules, and an LLM for leftovers."
+requires-python = ">=3.11"
+dependencies = ["pytest>=7.4"]
+
+[project.scripts]
+migrate = "migrator.cli:main"
+
+[tool.setuptools]
+packages = ["migrator"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]       # the migrator's own tests; examples/ are migration targets
+pythonpath = ["."]

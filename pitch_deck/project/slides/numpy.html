@@ -1,0 +1,26 @@
+<section id="numpy" class="dark">
+<div class="head">
+<p class="eyebrow">Result 1 · NumPy 1.x → 2.5.4</p>
+<h2>A broken project, made green</h2>
+</div>
+<div class="row grow" style="align-items:flex-start;">
+<div class="stat rise" style="--i:0;">
+<p class="num">0 → 11</p>
+<p class="label">tests passing. Before the run, no test file could even load.</p>
+</div>
+<div class="stat rise" style="--i:1;">
+<p class="num">10</p>
+<p class="label">lines fixed by changelog rules. No AI involved.</p>
+</div>
+<div class="stat rise" style="--i:2;">
+<p class="num">1</p>
+<p class="label">line fixed by the LLM, accepted on its first attempt.</p>
+</div>
+<div class="stat rise" style="--i:3;">
+<p class="num">0</p>
+<p class="label">test files edited. All locked for the whole run.</p>
+</div>
+</div>
+<p class="note">Run 20261130-150650 · sample project with 11 removed or deprecated NumPy APIs · LLM: Groq, openai/gpt-oss-120b</p>
+<aside>Our first end-to-end migration. The sample project used 11 APIs that NumPy 2 removed or deprecated. The changelog rules fixed ten. Only np.msort needed the LLM, because its replacement takes different arguments. Zero test edits.</aside>
+</section>

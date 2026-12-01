@@ -1,0 +1,25 @@
+<section id="guardrails">
+<div class="head">
+<p class="eyebrow">Guardrails, enforced in code</p>
+<h2>Four rules the agent can’t break</h2>
+</div>
+<div class="row grow">
+<div class="card rise" style="--i:0;">
+<h3>Tests are locked</h3>
+<p class="body">Edits to test files are rejected up front, and file hashes are re-checked after every step.</p>
+</div>
+<div class="card rise" style="--i:1;">
+<h3>Green or nothing</h3>
+<p class="body">If the full suite isn’t passing at the end, every change is rolled back automatically.</p>
+</div>
+<div class="card rise" style="--i:2;">
+<h3>Snapshot first</h3>
+<p class="body">Each run copies the project before touching it. Any run can be undone with one command.</p>
+</div>
+<div class="card rise" style="--i:3;">
+<h3>Every AI call logged</h3>
+<p class="body">Prompt, response, provider, and whether the edit was accepted or rejected, and why.</p>
+</div>
+</div>
+<aside>These aren’t prompt instructions, they’re code. The model can propose anything; the pipeline refuses test edits, refuses half-finished migrations, and logs every call so a reviewer can audit it.</aside>
+</section>

@@ -1,0 +1,23 @@
+<section id="limits" class="alt">
+<div class="head">
+<p class="eyebrow">Honest scope</p>
+<h2>Where it stops today, and what’s next</h2>
+</div>
+<div class="row grow">
+<div class="card rise" style="--i:0;">
+<p class="tag-warn">Limits today</p>
+<p class="body">Python projects with a pytest suite only.</p>
+<p class="body">Rules cover module-level calls and simple renames; method calls that need type information go to the LLM or to a human.</p>
+<p class="body">Only as good as the tests: lines no test runs are flagged for manual review.</p>
+<p class="body">Changelogs need a light cleanup into one entry per line.</p>
+</div>
+<div class="card rise" style="--i:1;">
+<p class="tag">Next</p>
+<p class="body">Get PayCore to green and add more real libraries as benchmarks.</p>
+<p class="body">Parse real release notes directly from PyPI and GitHub.</p>
+<p class="body">Run inside CI or a container, so project code never runs on a laptop, and open the result as a pull request.</p>
+<p class="body">Use git branches instead of copying the project for each snapshot.</p>
+</div>
+</div>
+<aside>Say the limits before the judges do. Coverage matters most: the agent can only prove what the tests exercise, and it tells you when a changed line isn’t covered. Already solved since the first round: token budgets per model, affected-only test reruns, and flaky-test detection.</aside>
+</section>

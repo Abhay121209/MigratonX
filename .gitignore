@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.migrate/
+*.egg-info/
+*.pyc
+.env
+.env.*
+*.key
+*.pem
+*.crdownload

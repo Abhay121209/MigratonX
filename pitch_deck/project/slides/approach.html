@@ -1,0 +1,26 @@
+<section id="approach" class="alt">
+<div class="head">
+<p class="eyebrow">How it works</p>
+<h2>Facts first, AI last, tests decide</h2>
+</div>
+<div class="row-tight grow">
+<div class="card rise" style="--i:0;">
+<p class="tag">1 · Detect, no AI</p>
+<h3>Three ground-truth signals</h3>
+<p class="body">Deprecation warnings from a test run, changelog removals matched with Python’s <span class="mono">ast</span>, and failing-test tracebacks mapped to source lines.</p>
+</div>
+<x-connector head="end" style="width:56px; height:0; align-self:center; color:#1C7F55; border-width:4px;"></x-connector>
+<div class="card rise" style="--i:1;">
+<p class="tag">2 · Fix, cheapest first</p>
+<h3>Rules, then the LLM</h3>
+<p class="body">Simple renames from the changelog are rewritten at exact positions. Only what is left goes to an LLM, with the flagged lines, changelog and test output.</p>
+</div>
+<x-connector head="end" style="width:56px; height:0; align-self:center; color:#1C7F55; border-width:4px;"></x-connector>
+<div class="card rise" style="--i:2;">
+<p class="tag">3 · Verify</p>
+<h3>The suite is the judge</h3>
+<p class="body">Every fix runs the full test suite. A fix that breaks a passing test is undone and retried with the reason. The run is kept only if everything passes.</p>
+</div>
+</div>
+<aside>The core idea. Detection never uses AI. Most fixes never use AI either: they come straight from the changelog. The LLM only sees the leftovers, and pytest, not the model, decides what is kept.</aside>
+</section>

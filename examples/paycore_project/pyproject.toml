@@ -1,0 +1,9 @@
+[project]
+name = "billing"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+# vendor/ holds the new PayCore SDK (stands in for an installed package; the agent never edits it)
+[tool.pytest.ini_options]
+pythonpath = [".", "vendor"]
+testpaths = ["tests"]
